@@ -9,6 +9,6 @@
 * [Clone the project from GitHub](https://github.com/BroProducts/faithQuiz)
 
 
-## Step 3
-* Install dependencies
-`cd path/to/faithgame; npm install`
+## Step 3 Install dependencies
+* `cd path/to/faithgame; npm install`
+
