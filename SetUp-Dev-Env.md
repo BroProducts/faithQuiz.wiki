@@ -14,6 +14,7 @@
 
 ## Step 4 Add database config
 * db.conf:
+
 `module.exports = 'mongodb://<username>:<password>@<host>:<port>/<db>';`
 
 ## Step 5 Run the App
