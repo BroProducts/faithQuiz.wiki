@@ -11,3 +11,4 @@
 
 ## Step 3
 * Install dependencies
+> cd path/to/faithgame; npm install
