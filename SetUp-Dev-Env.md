@@ -25,3 +25,5 @@
 
 ## Step 5 Run the App
 `npm start`
+
+![cmdnpmstart](http://i.imgur.com/gJhfcsB.png)
