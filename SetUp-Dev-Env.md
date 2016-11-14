@@ -6,5 +6,5 @@
 * [mongodb](https://www.mongodb.com/)
 
 ## Step 2 Get the Project
-
+* [Clone the project from GitHub](https://github.com/BroProducts/faithQuiz)
 ## Step 3
