@@ -5,6 +5,6 @@
 * [nodejs & npm](https://nodejs.org/en/)
 * [mongodb](https://www.mongodb.com/)
 
-## Step 2
+## Step 2 Get the Project
 
 ## Step 3
