@@ -10,3 +10,4 @@
 
 
 ## Step 3
+* Install dependencies
