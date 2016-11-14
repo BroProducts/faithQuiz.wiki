@@ -15,7 +15,7 @@
 `cd path/to/faithgame; npm install`
 
 ## Step 4 Add database config file
-* create new file **db.conf** in the **config folder**
+* create new file **db.conf** in the **config folder** with this content:
 
 `module.exports = 'mongodb://<username>:<password>@<host>:<port>/<db>';`
 
