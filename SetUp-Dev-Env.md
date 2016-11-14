@@ -10,7 +10,9 @@
 
 
 ## Step 3 Install dependencies
-* `cd path/to/faithgame; npm install`
+* open the cmd/terminal and type                            
+
+`cd path/to/faithgame; npm install`
 
 ## Step 4 Add database config
 * db.conf:
