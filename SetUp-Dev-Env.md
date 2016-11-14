@@ -14,6 +14,8 @@
 
 `cd path/to/faithgame; npm install`
 
+![cmdnpminstall](http://i.imgur.com/BSeuM3b.png)
+
 ## Step 4 Add database config file
 * create new file **db.conf** in the **config** folder with this content:
 
