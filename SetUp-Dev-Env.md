@@ -22,6 +22,7 @@
 `module.exports = 'mongodb://<username>:<password>@<host>:<port>/<db>';`
 
 Example:
+
 `module.exports = 'mongodb://localhost:27017/db';`
 
 ![dbconffile](http://i.imgur.com/Tbc0UpQ.png)
