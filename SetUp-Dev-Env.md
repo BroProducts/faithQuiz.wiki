@@ -18,6 +18,7 @@
 * create new file **db.conf** in the **config** folder with this content:
 
 `module.exports = 'mongodb://<username>:<password>@<host>:<port>/<db>';`
+
 ![dbconffile](http://i.imgur.com/Tbc0UpQ.png)
 
 ## Step 5 Run the App
