@@ -16,8 +16,8 @@
 
 ![cmdnpminstall](http://i.imgur.com/BSeuM3b.png)
 
-## Step 4 Add database config file
-* create new file **db.conf** in the **config** folder with this content:
+## Step 4 Edit database config file
+* If you have **process.env.MONGODB_URI** defined you dont need to change anything, if you want to use any other mongodb edit the connection string :
 
 `module.exports = 'mongodb://<username>:<password>@<host>:<port>/<db>';`
 
