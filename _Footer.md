@@ -1,1 +1,1 @@
-:octocat: 
+Faith Game Wiki :octocat: 
